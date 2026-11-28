@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:04:26.848270",
+  "generated_at": "2026-11-28T16:19:27.637672",
   "current_threshold": 8,
   "current_weights": {
     "GDP": 0.6,
@@ -248,10 +248,10 @@
       "delta": -0.05,
       "action": "LOWER",
       "confidence": "MEDIUM",
-      "n": 133,
-      "brier": 0.2687,
+      "n": 135,
+      "brier": 0.2666,
       "reason": [
-        "Below random: Brier=0.2687 (random=0.25) (n=133)"
+        "Below random: Brier=0.2666 (random=0.25) (n=135)"
       ]
     },
     {
