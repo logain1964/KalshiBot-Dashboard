@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T02:04:26.188657",
-  "total_resolved": 2808,
+  "generated_at": "2026-11-29T12:04:21.184221",
+  "total_resolved": 2809,
   "by_model": {
     "GDP": {
       "n": 16,
@@ -31,18 +31,18 @@
       "event_avg_brier": 0.1407
     },
     "MLS_GAME": {
-      "n": 135,
-      "correct": 69,
-      "acc_pct": 51.1,
-      "avg_brier": 0.2666,
-      "avg_logloss": 0.7462,
+      "n": 136,
+      "correct": 70,
+      "acc_pct": 51.5,
+      "avg_brier": 0.2652,
+      "avg_logloss": 0.7431,
       "avg_edge": 13.4,
       "beats_random": false,
-      "n_events": 96,
+      "n_events": 97,
       "correlated_events": 37,
       "gate1_n_ok": true,
-      "event_acc_pct": 48.3,
-      "event_avg_brier": 0.2715
+      "event_acc_pct": 48.8,
+      "event_avg_brier": 0.2695
     },
     "MLB_GAME": {
       "n": 135,
