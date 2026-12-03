@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:17:26.233752",
+  "generated_at": "2026-12-03T02:02:19.195388",
   "total_resolved": 2812,
   "by_model": {
     "GDP": {
@@ -241,12 +241,12 @@
     },
     "CLAIMS": {
       "status": "OK",
-      "days_since": 8,
+      "days_since": 9,
       "last_resolved": "2026-11-24"
     },
     "CPI": {
       "status": "STALE",
-      "days_since": 61,
+      "days_since": 62,
       "last_resolved": "2026-10-02"
     },
     "EPL_GAME": {
@@ -261,22 +261,22 @@
     },
     "GDP": {
       "status": "OK",
-      "days_since": 42,
+      "days_since": 43,
       "last_resolved": "2026-10-21"
     },
     "JOBS": {
       "status": "OK",
-      "days_since": 26,
+      "days_since": 27,
       "last_resolved": "2026-11-06"
     },
     "MLB_GAME": {
       "status": "STALE",
-      "days_since": 66,
+      "days_since": 67,
       "last_resolved": "2026-09-27"
     },
     "MLS_GAME": {
       "status": "OK",
-      "days_since": 5,
+      "days_since": 6,
       "last_resolved": "2026-11-27"
     },
     "NBA_CHAMP": {
@@ -291,12 +291,12 @@
     },
     "NFL_GAME": {
       "status": "OK",
-      "days_since": 13,
+      "days_since": 14,
       "last_resolved": "2026-11-19"
     },
     "NFL_SPREAD": {
       "status": "OK",
-      "days_since": 6,
+      "days_since": 7,
       "last_resolved": "2026-11-26"
     },
     "NHL_CHAMP": {
@@ -316,7 +316,7 @@
     },
     "SOCCER_GAME": {
       "status": "STALE",
-      "days_since": 155,
+      "days_since": 156,
       "last_resolved": "2026-06-30"
     }
   },
