@@ -4,10 +4,10 @@
     "version": "1.0",
     "description": "SEDE autonomous portfolio -- subscriber-facing track record. SEPARATE from paper_trades.json (Rus validation record). Never write to paper_trades.json from portfolio_manager_sede.py.",
     "starting_bankroll": 1000.0,
-    "current_bankroll": 972.98,
+    "current_bankroll": 947.98,
     "currency": "USD",
     "status": "paper",
-    "last_updated": "2026-12-04T10:17:13"
+    "last_updated": "2026-12-04T20:02:19"
   },
   "config": {
     "sizing": {
@@ -31,46 +31,21 @@
     }
   },
   "performance": {
-    "total_trades": 13,
+    "total_trades": 14,
     "open_trades": 8,
-    "closed_trades": 5,
+    "closed_trades": 6,
     "wins": 2,
-    "losses": 2,
+    "losses": 3,
     "early_exits": 1,
-    "win_rate_pct": 40.0,
-    "total_pnl": -27.02,
-    "running_bankroll": 972.98,
+    "win_rate_pct": 33.3,
+    "total_pnl": -52.02,
+    "running_bankroll": 947.98,
     "peak_bankroll": 1000.0,
-    "max_drawdown_dollars": 27.02,
+    "max_drawdown_dollars": 52.02,
     "avg_edge_cents": 20.29534505481626,
-    "avg_brier_score": 0.191
+    "avg_brier_score": 0.1791
   },
   "open_positions": [
-    {
-      "id": 1,
-      "entered_at": "2026-06-20 21:02 CT",
-      "market_ticker": "KXBTCMINY-27JAN01-50000.00",
-      "description": "BTC<$50k Dec31",
-      "model": "BTC",
-      "direction": "NO",
-      "entry_price_cents": 43.50000000000001,
-      "contracts": 57,
-      "size_dollars": 25.0,
-      "max_loss_dollars": 25.0,
-      "max_profit_dollars": 24.8,
-      "model_probability_pct": 63.742690949539075,
-      "edge_cents": 20.242690949539067,
-      "sede_rating": "HIGH",
-      "status": "OPEN",
-      "result": null,
-      "exit_price_cents": null,
-      "exit_date": null,
-      "pnl_dollars": null,
-      "brier_score": null,
-      "close_note": null,
-      "current_price_cents": 18.5,
-      "last_checked": "2026-12-04 10:17 CT"
-    },
     {
       "id": 4,
       "entered_at": "2026-07-30 21:05 CT",
@@ -94,7 +69,7 @@
       "brier_score": null,
       "close_note": null,
       "current_price_cents": 90.5,
-      "last_checked": "2026-12-04 10:17 CT"
+      "last_checked": "2026-12-04 20:02 CT"
     },
     {
       "id": 6,
@@ -119,7 +94,7 @@
       "brier_score": null,
       "close_note": null,
       "current_price_cents": 94.5,
-      "last_checked": "2026-12-04 10:17 CT"
+      "last_checked": "2026-12-04 20:02 CT"
     },
     {
       "id": 7,
@@ -144,7 +119,7 @@
       "brier_score": null,
       "close_note": null,
       "current_price_cents": 57.5,
-      "last_checked": "2026-12-04 10:17 CT"
+      "last_checked": "2026-12-04 20:02 CT"
     },
     {
       "id": 9,
@@ -169,7 +144,7 @@
       "brier_score": null,
       "close_note": null,
       "current_price_cents": 73.5,
-      "last_checked": "2026-12-04 10:17 CT"
+      "last_checked": "2026-12-04 20:02 CT"
     },
     {
       "id": 11,
@@ -193,8 +168,8 @@
       "pnl_dollars": null,
       "brier_score": null,
       "close_note": null,
-      "current_price_cents": 78.5,
-      "last_checked": "2026-12-04 10:17 CT"
+      "current_price_cents": 80.5,
+      "last_checked": "2026-12-04 20:02 CT"
     },
     {
       "id": 12,
@@ -218,8 +193,8 @@
       "pnl_dollars": null,
       "brier_score": null,
       "close_note": null,
-      "current_price_cents": 75.0,
-      "last_checked": "2026-12-04 10:17 CT"
+      "current_price_cents": 74.0,
+      "last_checked": "2026-12-04 20:02 CT"
     },
     {
       "id": 13,
@@ -243,8 +218,32 @@
       "pnl_dollars": null,
       "brier_score": null,
       "close_note": null,
-      "current_price_cents": 76.5,
-      "last_checked": "2026-12-04 10:17 CT"
+      "current_price_cents": 30.5,
+      "last_checked": "2026-12-04 20:02 CT",
+      "_thesis_decay_flagged_at": "2026-12-04 20:02 CT"
+    },
+    {
+      "id": 14,
+      "entered_at": "2026-12-04 20:02 CT",
+      "market_ticker": "KXBTCMINY-27JAN01-35000.00",
+      "description": "BTC<$35k Dec31",
+      "model": "BTC",
+      "direction": "NO",
+      "entry_price_cents": 58.5,
+      "contracts": 51,
+      "size_dollars": 30.0,
+      "max_loss_dollars": 30.0,
+      "max_profit_dollars": 29.83,
+      "model_probability_pct": 89.42141151728404,
+      "edge_cents": 30.921411517284042,
+      "sede_rating": "HIGH",
+      "status": "OPEN",
+      "result": null,
+      "exit_price_cents": null,
+      "exit_date": null,
+      "pnl_dollars": null,
+      "brier_score": null,
+      "close_note": null
     }
   ],
   "closed_positions": [
@@ -371,6 +370,31 @@
       "close_note": "Market resolved yes -- our NO loses",
       "current_price_cents": 1.0,
       "last_checked": "2026-12-03 06:02 CT"
+    },
+    {
+      "id": 1,
+      "entered_at": "2026-06-20 21:02 CT",
+      "market_ticker": "KXBTCMINY-27JAN01-50000.00",
+      "description": "BTC<$50k Dec31",
+      "model": "BTC",
+      "direction": "NO",
+      "entry_price_cents": 43.50000000000001,
+      "contracts": 57,
+      "size_dollars": 25.0,
+      "max_loss_dollars": 25.0,
+      "max_profit_dollars": 24.8,
+      "model_probability_pct": 63.742690949539075,
+      "edge_cents": 20.242690949539067,
+      "sede_rating": "HIGH",
+      "status": "CLOSED",
+      "result": "LOST",
+      "exit_price_cents": 0.0,
+      "exit_date": "2026-12-04 20:02 CT",
+      "pnl_dollars": -25.0,
+      "brier_score": 0.1315,
+      "close_note": "Market resolved yes -- our NO loses",
+      "current_price_cents": 18.5,
+      "last_checked": "2026-12-04 10:17 CT"
     }
   ],
   "daily_snapshots": [
@@ -2224,6 +2248,17 @@
     },
     {
       "date": "2026-12-04",
+      "bankroll": 972.98,
+      "total_pnl": -27.02,
+      "open_positions": 8,
+      "closed_positions": 5,
+      "wins": 2,
+      "losses": 2,
+      "win_rate_pct": 40.0,
+      "avg_brier": 0.191
+    },
+    {
+      "date": "2026-12-05",
       "bankroll": 972.98,
       "total_pnl": -27.02,
       "open_positions": 8,
