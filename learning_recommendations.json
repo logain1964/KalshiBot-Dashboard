@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:02:16.517023",
+  "generated_at": "2026-12-05T12:02:16.544307",
   "current_threshold": 8,
   "current_weights": {
     "GDP": 0.6,
@@ -137,6 +137,19 @@
     }
   ],
   "weight_recs": [
+    {
+      "model": "BTC",
+      "current_weight": 0.8,
+      "suggested_weight": 0.8,
+      "delta": 0.0,
+      "action": "HOLD",
+      "confidence": "INSUFFICIENT_DATA",
+      "n": 0,
+      "brier": null,
+      "reason": [
+        "Need 20 more resolved signals (have 0)"
+      ]
+    },
     {
       "model": "CLAIMS",
       "current_weight": 0.55,
@@ -344,29 +357,8 @@
       "reason": [
         "Need 20 more resolved signals (have 0)"
       ]
-    },
-    {
-      "model": "BTC",
-      "n": 0,
-      "brier": null,
-      "current_weight": 0.8,
-      "suggested_weight": 0.8,
-      "delta": 0.0,
-      "action": "HOLD",
-      "confidence": "INSUFFICIENT_DATA",
-      "reason": [
-        "Insufficient sample (need 20+, have 0)"
-      ],
-      "auto_apply_eligible": false
     }
   ],
   "any_actionable": true,
-  "auto_apply_ready": false,
-  "last_signal_resolved": {
-    "market": "BTC<$50k Dec31",
-    "model": "BTC",
-    "direction": "NO",
-    "outcome": "LOST",
-    "timestamp": "2026-12-05T02:02:16.780550"
-  }
+  "auto_apply_ready": false
 }
