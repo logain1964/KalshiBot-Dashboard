@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T12:02:16.652233",
-  "total_signals": 2289,
+  "generated_at": "2026-12-05T16:17:07.452575",
+  "total_signals": 2290,
   "signals_with_stats": 350,
   "min_resolved_required": 5,
   "signals": {
@@ -41202,6 +41202,24 @@
       "avg_edge_cents": 8.2,
       "avg_kalshi_cents": 10.5,
       "avg_model_pct": 18.7,
+      "confidence": "INSUFFICIENT_DATA",
+      "last_fired": "2026-12-05",
+      "has_stats": false
+    },
+    "CPI YoY>3.5% NOV|NO|CPI": {
+      "market": "CPI YoY>3.5% NOV",
+      "direction": "NO",
+      "model": "CPI",
+      "market_type": "CPI",
+      "fires": 1,
+      "resolved": 0,
+      "wins": 0,
+      "win_rate_pct": null,
+      "avg_brier": null,
+      "beats_random": null,
+      "avg_edge_cents": 5.2,
+      "avg_kalshi_cents": 92.5,
+      "avg_model_pct": 97.7,
       "confidence": "INSUFFICIENT_DATA",
       "last_fired": "2026-12-05",
       "has_stats": false
