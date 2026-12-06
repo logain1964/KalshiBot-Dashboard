@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T02:02:09.612160",
-  "total_signals": 2293,
+  "generated_at": "2026-12-06T12:02:16.254731",
+  "total_signals": 2295,
   "signals_with_stats": 350,
   "min_resolved_required": 5,
   "signals": {
@@ -41276,6 +41276,42 @@
       "avg_model_pct": 45.0,
       "confidence": "INSUFFICIENT_DATA",
       "last_fired": "2026-12-05",
+      "has_stats": false
+    },
+    "CPI YoY>3.7% NOV|NO|CPI": {
+      "market": "CPI YoY>3.7% NOV",
+      "direction": "NO",
+      "model": "CPI",
+      "market_type": "CPI",
+      "fires": 1,
+      "resolved": 0,
+      "wins": 0,
+      "win_rate_pct": null,
+      "avg_brier": null,
+      "beats_random": null,
+      "avg_edge_cents": 40.9,
+      "avg_kalshi_cents": 58.5,
+      "avg_model_pct": 99.4,
+      "confidence": "INSUFFICIENT_DATA",
+      "last_fired": "2026-12-06",
+      "has_stats": false
+    },
+    "CRY vs MUN -- CRY wins|YES|EPL_GAME": {
+      "market": "CRY vs MUN -- CRY wins",
+      "direction": "YES",
+      "model": "EPL_GAME",
+      "market_type": "EPL_GAME",
+      "fires": 1,
+      "resolved": 0,
+      "wins": 0,
+      "win_rate_pct": null,
+      "avg_brier": null,
+      "beats_random": null,
+      "avg_edge_cents": 8.3,
+      "avg_kalshi_cents": 28.5,
+      "avg_model_pct": 36.8,
+      "confidence": "INSUFFICIENT_DATA",
+      "last_fired": "2026-12-06",
       "has_stats": false
     }
   }
