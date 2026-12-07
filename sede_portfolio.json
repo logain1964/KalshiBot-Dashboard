@@ -7,7 +7,7 @@
     "current_bankroll": 947.98,
     "currency": "USD",
     "status": "paper",
-    "last_updated": "2026-12-07T06:02:13"
+    "last_updated": "2026-12-07T10:17:13"
   },
   "config": {
     "sizing": {
@@ -69,7 +69,7 @@
       "brier_score": null,
       "close_note": null,
       "current_price_cents": 92.0,
-      "last_checked": "2026-12-07 06:02 CT"
+      "last_checked": "2026-12-07 10:17 CT"
     },
     {
       "id": 6,
@@ -94,7 +94,7 @@
       "brier_score": null,
       "close_note": null,
       "current_price_cents": 95.0,
-      "last_checked": "2026-12-07 06:02 CT"
+      "last_checked": "2026-12-07 10:17 CT"
     },
     {
       "id": 7,
@@ -118,8 +118,8 @@
       "pnl_dollars": null,
       "brier_score": null,
       "close_note": null,
-      "current_price_cents": 57.5,
-      "last_checked": "2026-12-07 06:02 CT"
+      "current_price_cents": 58.0,
+      "last_checked": "2026-12-07 10:17 CT"
     },
     {
       "id": 9,
@@ -143,8 +143,8 @@
       "pnl_dollars": null,
       "brier_score": null,
       "close_note": null,
-      "current_price_cents": 75.5,
-      "last_checked": "2026-12-07 06:02 CT"
+      "current_price_cents": 74.5,
+      "last_checked": "2026-12-07 10:17 CT"
     },
     {
       "id": 11,
@@ -169,7 +169,7 @@
       "brier_score": null,
       "close_note": null,
       "current_price_cents": 84.0,
-      "last_checked": "2026-12-07 06:02 CT"
+      "last_checked": "2026-12-07 10:17 CT"
     },
     {
       "id": 12,
@@ -193,8 +193,8 @@
       "pnl_dollars": null,
       "brier_score": null,
       "close_note": null,
-      "current_price_cents": 73.0,
-      "last_checked": "2026-12-07 06:02 CT"
+      "current_price_cents": 69.0,
+      "last_checked": "2026-12-07 10:17 CT"
     },
     {
       "id": 13,
@@ -218,8 +218,8 @@
       "pnl_dollars": null,
       "brier_score": null,
       "close_note": null,
-      "current_price_cents": 60.5,
-      "last_checked": "2026-12-07 06:02 CT",
+      "current_price_cents": 64.5,
+      "last_checked": "2026-12-07 10:17 CT",
       "_thesis_decay_flagged_at": "2026-12-04 20:02 CT"
     },
     {
@@ -244,8 +244,8 @@
       "pnl_dollars": null,
       "brier_score": null,
       "close_note": null,
-      "current_price_cents": 80.5,
-      "last_checked": "2026-12-07 06:02 CT"
+      "current_price_cents": 79.5,
+      "last_checked": "2026-12-07 10:17 CT"
     }
   ],
   "closed_positions": [
