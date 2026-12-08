@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T16:17:12.999375",
-  "total_signals": 2296,
+  "generated_at": "2026-12-08T02:02:18.012119",
+  "total_signals": 2297,
   "signals_with_stats": 350,
   "min_resolved_required": 5,
   "signals": {
@@ -41330,6 +41330,24 @@
       "avg_model_pct": 71.1,
       "confidence": "INSUFFICIENT_DATA",
       "last_fired": "2026-12-06",
+      "has_stats": false
+    },
+    "Claims>200K Dec10|YES|CLAIMS": {
+      "market": "Claims>200K Dec10",
+      "direction": "YES",
+      "model": "CLAIMS",
+      "market_type": "JOBLESS_CLAIMS",
+      "fires": 1,
+      "resolved": 0,
+      "wins": 0,
+      "win_rate_pct": null,
+      "avg_brier": null,
+      "beats_random": null,
+      "avg_edge_cents": 5.4,
+      "avg_kalshi_cents": 31.5,
+      "avg_model_pct": 36.9,
+      "confidence": "INSUFFICIENT_DATA",
+      "last_fired": "2026-12-07",
       "has_stats": false
     }
   }
