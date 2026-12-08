@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T12:02:27.915746",
-  "total_signals": 2297,
+  "generated_at": "2026-12-08T16:17:23.176062",
+  "total_signals": 2299,
   "signals_with_stats": 350,
   "min_resolved_required": 5,
   "signals": {
@@ -41348,6 +41348,42 @@
       "avg_model_pct": 36.9,
       "confidence": "INSUFFICIENT_DATA",
       "last_fired": "2026-12-07",
+      "has_stats": false
+    },
+    "Claims>195K Dec10|NO|CLAIMS": {
+      "market": "Claims>195K Dec10",
+      "direction": "NO",
+      "model": "CLAIMS",
+      "market_type": "JOBLESS_CLAIMS",
+      "fires": 1,
+      "resolved": 0,
+      "wins": 0,
+      "win_rate_pct": null,
+      "avg_brier": null,
+      "beats_random": null,
+      "avg_edge_cents": 5.7,
+      "avg_kalshi_cents": 46.5,
+      "avg_model_pct": 52.2,
+      "confidence": "INSUFFICIENT_DATA",
+      "last_fired": "2026-12-08",
+      "has_stats": false
+    },
+    "HUL vs TOT -- HUL wins|YES|EPL_GAME": {
+      "market": "HUL vs TOT -- HUL wins",
+      "direction": "YES",
+      "model": "EPL_GAME",
+      "market_type": "EPL_GAME",
+      "fires": 1,
+      "resolved": 0,
+      "wins": 0,
+      "win_rate_pct": null,
+      "avg_brier": null,
+      "beats_random": null,
+      "avg_edge_cents": 17.7,
+      "avg_kalshi_cents": 20.0,
+      "avg_model_pct": 37.7,
+      "confidence": "INSUFFICIENT_DATA",
+      "last_fired": "2026-12-08",
       "has_stats": false
     }
   }
