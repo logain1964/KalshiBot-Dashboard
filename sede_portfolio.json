@@ -4,10 +4,10 @@
     "version": "1.0",
     "description": "SEDE autonomous portfolio -- subscriber-facing track record. SEPARATE from paper_trades.json (Rus validation record). Never write to paper_trades.json from portfolio_manager_sede.py.",
     "starting_bankroll": 1000.0,
-    "current_bankroll": 947.98,
+    "current_bankroll": 1007.47,
     "currency": "USD",
     "status": "paper",
-    "last_updated": "2026-12-10T06:02:23"
+    "last_updated": "2026-12-10T10:17:23"
   },
   "config": {
     "sizing": {
@@ -32,18 +32,18 @@
   },
   "performance": {
     "total_trades": 14,
-    "open_trades": 8,
-    "closed_trades": 6,
-    "wins": 2,
+    "open_trades": 6,
+    "closed_trades": 8,
+    "wins": 4,
     "losses": 3,
     "early_exits": 1,
-    "win_rate_pct": 33.3,
-    "total_pnl": -52.02,
-    "running_bankroll": 947.98,
-    "peak_bankroll": 1000.0,
+    "win_rate_pct": 50.0,
+    "total_pnl": 7.47,
+    "running_bankroll": 1007.47,
+    "peak_bankroll": 1007.47,
     "max_drawdown_dollars": 52.02,
     "avg_edge_cents": 20.29534505481626,
-    "avg_brier_score": 0.1791
+    "avg_brier_score": 0.4093
   },
   "open_positions": [
     {
@@ -69,7 +69,7 @@
       "brier_score": null,
       "close_note": null,
       "current_price_cents": 75.5,
-      "last_checked": "2026-12-10 06:02 CT"
+      "last_checked": "2026-12-10 10:17 CT"
     },
     {
       "id": 6,
@@ -94,7 +94,7 @@
       "brier_score": null,
       "close_note": null,
       "current_price_cents": 91.5,
-      "last_checked": "2026-12-10 06:02 CT"
+      "last_checked": "2026-12-10 10:17 CT"
     },
     {
       "id": 7,
@@ -118,8 +118,8 @@
       "pnl_dollars": null,
       "brier_score": null,
       "close_note": null,
-      "current_price_cents": 56.5,
-      "last_checked": "2026-12-10 06:02 CT"
+      "current_price_cents": 57.5,
+      "last_checked": "2026-12-10 10:17 CT"
     },
     {
       "id": 9,
@@ -143,58 +143,8 @@
       "pnl_dollars": null,
       "brier_score": null,
       "close_note": null,
-      "current_price_cents": 72.0,
-      "last_checked": "2026-12-10 06:02 CT"
-    },
-    {
-      "id": 11,
-      "entered_at": "2026-11-22 20:04 CT",
-      "market_ticker": "KXECONSTATCPIYOY-26NOV-T3.8",
-      "description": "CPI YoY>3.8% NOV",
-      "model": "CPI",
-      "direction": "NO",
-      "entry_price_cents": 69.5,
-      "contracts": 43,
-      "size_dollars": 30.0,
-      "max_loss_dollars": 30.0,
-      "max_profit_dollars": 29.88,
-      "model_probability_pct": 99.70201814141085,
-      "edge_cents": 30.202018141410843,
-      "sede_rating": "HIGH",
-      "status": "OPEN",
-      "result": null,
-      "exit_price_cents": null,
-      "exit_date": null,
-      "pnl_dollars": null,
-      "brier_score": null,
-      "close_note": null,
-      "current_price_cents": 79.0,
-      "last_checked": "2026-12-10 06:02 CT"
-    },
-    {
-      "id": 12,
-      "entered_at": "2026-11-23 06:03 CT",
-      "market_ticker": "KXECONSTATCPIYOY-26NOV-T3.6",
-      "description": "CPI YoY>3.6% NOV",
-      "model": "CPI",
-      "direction": "NO",
-      "entry_price_cents": 70.5,
-      "contracts": 42,
-      "size_dollars": 30.0,
-      "max_loss_dollars": 30.0,
-      "max_profit_dollars": 29.61,
-      "model_probability_pct": 98.7775566598318,
-      "edge_cents": 28.2775566598318,
-      "sede_rating": "HIGH",
-      "status": "OPEN",
-      "result": null,
-      "exit_price_cents": null,
-      "exit_date": null,
-      "pnl_dollars": null,
-      "brier_score": null,
-      "close_note": null,
-      "current_price_cents": 75.5,
-      "last_checked": "2026-12-10 06:02 CT"
+      "current_price_cents": 73.5,
+      "last_checked": "2026-12-10 10:17 CT"
     },
     {
       "id": 13,
@@ -218,8 +168,8 @@
       "pnl_dollars": null,
       "brier_score": null,
       "close_note": null,
-      "current_price_cents": 68.5,
-      "last_checked": "2026-12-10 06:02 CT",
+      "current_price_cents": 64.5,
+      "last_checked": "2026-12-10 10:17 CT",
       "_thesis_decay_flagged_at": "2026-12-04 20:02 CT"
     },
     {
@@ -244,8 +194,8 @@
       "pnl_dollars": null,
       "brier_score": null,
       "close_note": null,
-      "current_price_cents": 86.0,
-      "last_checked": "2026-12-10 06:02 CT"
+      "current_price_cents": 86.5,
+      "last_checked": "2026-12-10 10:17 CT"
     }
   ],
   "closed_positions": [
@@ -397,6 +347,56 @@
       "close_note": "Market resolved yes -- our NO loses",
       "current_price_cents": 18.5,
       "last_checked": "2026-12-04 10:17 CT"
+    },
+    {
+      "id": 11,
+      "entered_at": "2026-11-22 20:04 CT",
+      "market_ticker": "KXECONSTATCPIYOY-26NOV-T3.8",
+      "description": "CPI YoY>3.8% NOV",
+      "model": "CPI",
+      "direction": "NO",
+      "entry_price_cents": 69.5,
+      "contracts": 43,
+      "size_dollars": 30.0,
+      "max_loss_dollars": 30.0,
+      "max_profit_dollars": 29.88,
+      "model_probability_pct": 99.70201814141085,
+      "edge_cents": 30.202018141410843,
+      "sede_rating": "HIGH",
+      "status": "CLOSED",
+      "result": "WON",
+      "exit_price_cents": 100.0,
+      "exit_date": "2026-12-10 10:17 CT",
+      "pnl_dollars": 29.88,
+      "brier_score": 0.994,
+      "close_note": "Market resolved no -- our NO wins",
+      "current_price_cents": 79.0,
+      "last_checked": "2026-12-10 06:02 CT"
+    },
+    {
+      "id": 12,
+      "entered_at": "2026-11-23 06:03 CT",
+      "market_ticker": "KXECONSTATCPIYOY-26NOV-T3.6",
+      "description": "CPI YoY>3.6% NOV",
+      "model": "CPI",
+      "direction": "NO",
+      "entry_price_cents": 70.5,
+      "contracts": 42,
+      "size_dollars": 30.0,
+      "max_loss_dollars": 30.0,
+      "max_profit_dollars": 29.61,
+      "model_probability_pct": 98.7775566598318,
+      "edge_cents": 28.2775566598318,
+      "sede_rating": "HIGH",
+      "status": "CLOSED",
+      "result": "WON",
+      "exit_price_cents": 100.0,
+      "exit_date": "2026-12-10 10:17 CT",
+      "pnl_dollars": 29.61,
+      "brier_score": 0.9757,
+      "close_note": "Market resolved no -- our NO wins",
+      "current_price_cents": 75.5,
+      "last_checked": "2026-12-10 06:02 CT"
     }
   ],
   "daily_snapshots": [

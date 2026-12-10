@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T12:02:22.413314",
-  "total_resolved": 2812,
+  "generated_at": "2026-12-10T16:17:19.521704",
+  "total_resolved": 2822,
   "by_model": {
     "GDP": {
       "n": 16,
@@ -17,18 +17,18 @@
       "event_avg_brier": 0.1883
     },
     "CPI": {
-      "n": 29,
-      "correct": 22,
-      "acc_pct": 75.9,
-      "avg_brier": 0.1722,
-      "avg_logloss": 0.4643,
-      "avg_edge": 50.4,
+      "n": 34,
+      "correct": 26,
+      "acc_pct": 76.5,
+      "avg_brier": 0.1759,
+      "avg_logloss": 0.5476,
+      "avg_edge": 46.2,
       "beats_random": true,
-      "n_events": 25,
-      "correlated_events": 1,
+      "n_events": 26,
+      "correlated_events": 2,
       "gate1_n_ok": false,
-      "event_acc_pct": 84.8,
-      "event_avg_brier": 0.1407
+      "event_acc_pct": 84.6,
+      "event_avg_brier": 0.1429
     },
     "MLS_GAME": {
       "n": 139,
@@ -115,18 +115,18 @@
       "event_avg_brier": 0.2065
     },
     "CLAIMS": {
-      "n": 25,
-      "correct": 11,
-      "acc_pct": 44.0,
-      "avg_brier": 0.1435,
-      "avg_logloss": 0.4544,
-      "avg_edge": 15.6,
+      "n": 30,
+      "correct": 12,
+      "acc_pct": 40.0,
+      "avg_brier": 0.1431,
+      "avg_logloss": 0.4563,
+      "avg_edge": 14.8,
       "beats_random": true,
-      "n_events": 6,
-      "correlated_events": 6,
+      "n_events": 7,
+      "correlated_events": 7,
       "gate1_n_ok": false,
-      "event_acc_pct": 44.2,
-      "event_avg_brier": 0.1471
+      "event_acc_pct": 40.7,
+      "event_avg_brier": 0.1462
     }
   },
   "unverified_models": {
@@ -216,20 +216,20 @@
       "rows_clear_15c_real": 1
     },
     "CLAIMS": {
-      "n": 25,
-      "n_events": 6,
-      "win_rate_pct": 44.0,
-      "mid_pnl_cents": 416.5,
-      "real_pnl_cents": 308.0,
-      "fees_cents": 40.0,
-      "event_mean_real_pnl_cents": 51.3,
-      "event_pnl_t_stat": 0.96,
+      "n": 30,
+      "n_events": 7,
+      "win_rate_pct": 40.0,
+      "mid_pnl_cents": 384.5,
+      "real_pnl_cents": 252.0,
+      "fees_cents": 49.0,
+      "event_mean_real_pnl_cents": 36.0,
+      "event_pnl_t_stat": 0.76,
       "events_pnl_positive": 5,
-      "pct_pnl_survives": 73.9,
-      "rows_clear_8c_mid": 19,
-      "rows_clear_8c_real": 13,
-      "rows_clear_15c_mid": 11,
-      "rows_clear_15c_real": 8
+      "pct_pnl_survives": 65.5,
+      "rows_clear_8c_mid": 22,
+      "rows_clear_8c_real": 15,
+      "rows_clear_15c_mid": 13,
+      "rows_clear_15c_real": 9
     }
   },
   "spread_stress_fee_mode": "round1",
@@ -241,13 +241,13 @@
     },
     "CLAIMS": {
       "status": "OK",
-      "days_since": 16,
-      "last_resolved": "2026-11-24"
+      "days_since": 0,
+      "last_resolved": "2026-12-10"
     },
     "CPI": {
-      "status": "STALE",
-      "days_since": 69,
-      "last_resolved": "2026-10-02"
+      "status": "OK",
+      "days_since": 0,
+      "last_resolved": "2026-12-10"
     },
     "EPL_GAME": {
       "status": "NEVER_RESOLVED",
@@ -326,8 +326,8 @@
     "stale_only": [
       {
         "model": "CLAIMS",
-        "dashboard_n": 25,
-        "scorer_n": 43
+        "dashboard_n": 30,
+        "scorer_n": 48
       }
     ]
   }

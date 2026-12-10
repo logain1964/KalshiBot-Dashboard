@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:02:22.427310",
+  "generated_at": "2026-12-10T16:17:19.536275",
   "current_threshold": 8,
   "current_weights": {
     "GDP": 0.6,
@@ -27,13 +27,13 @@
       "suggested_threshold": 9,
       "action": "RAISE",
       "confidence": "MEDIUM",
-      "n_above": 153,
-      "n_below": 22,
-      "brier_above": 0.32401,
-      "brier_below": 0.077543,
+      "n_above": 172,
+      "n_below": 30,
+      "brier_above": 0.307344,
+      "brier_below": 0.102407,
       "reason": [
-        "Sub-threshold signals winning: Brier=0.0775 (50.0% acc, n=22)",
-        "Above-threshold signals underperforming: Brier=0.3240 (n=153)"
+        "Sub-threshold signals winning: Brier=0.1024 (46.7% acc, n=30)",
+        "Above-threshold signals underperforming: Brier=0.3073 (n=172)"
       ]
     },
     {
@@ -42,13 +42,13 @@
       "suggested_threshold": 9,
       "action": "RAISE",
       "confidence": "MEDIUM",
-      "n_above": 367,
-      "n_below": 20,
-      "brier_above": 0.297509,
-      "brier_below": 0.215239,
+      "n_above": 485,
+      "n_below": 35,
+      "brier_above": 0.251625,
+      "brier_below": 0.123205,
       "reason": [
-        "Sub-threshold signals winning: Brier=0.2152 (30.0% acc, n=20)",
-        "Above-threshold signals underperforming: Brier=0.2975 (n=367)"
+        "Sub-threshold signals winning: Brier=0.1232 (60.0% acc, n=35)",
+        "Above-threshold signals underperforming: Brier=0.2516 (n=485)"
       ]
     },
     {
@@ -156,24 +156,11 @@
       "suggested_weight": 0.57,
       "delta": 0.02,
       "action": "RAISE",
-      "confidence": "LOW",
-      "n": 25,
-      "brier": 0.1435,
+      "confidence": "MEDIUM",
+      "n": 30,
+      "brier": 0.1431,
       "reason": [
-        "Good calibration: Brier=0.1435 (n=25)"
-      ]
-    },
-    {
-      "model": "CPI",
-      "current_weight": 0.9,
-      "suggested_weight": 0.92,
-      "delta": 0.02,
-      "action": "RAISE",
-      "confidence": "LOW",
-      "n": 29,
-      "brier": 0.1722,
-      "reason": [
-        "Good calibration: Brier=0.1722 (n=29)"
+        "Good calibration: Brier=0.1431 (n=30)"
       ]
     },
     {
@@ -357,8 +344,29 @@
       "reason": [
         "Need 20 more resolved signals (have 0)"
       ]
+    },
+    {
+      "model": "CPI",
+      "n": 34,
+      "brier": 0.1759,
+      "current_weight": 0.9,
+      "suggested_weight": 0.95,
+      "delta": 0.05,
+      "action": "RAISE",
+      "confidence": "HIGH",
+      "reason": [
+        "Strong performance: Brier=0.1759 (n=34)"
+      ],
+      "auto_apply_eligible": false
     }
   ],
   "any_actionable": true,
-  "auto_apply_ready": false
+  "auto_apply_ready": false,
+  "last_signal_resolved": {
+    "market": "CPI YoY>3.6% NOV",
+    "model": "CPI",
+    "direction": "NO",
+    "outcome": "WON",
+    "timestamp": "2026-12-10T16:17:22.236719"
+  }
 }
