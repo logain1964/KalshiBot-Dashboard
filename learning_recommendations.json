@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:17:19.536275",
+  "generated_at": "2026-12-11T02:02:21.226976",
   "current_threshold": 8,
   "current_weights": {
     "GDP": 0.6,
@@ -161,6 +161,19 @@
       "brier": 0.1431,
       "reason": [
         "Good calibration: Brier=0.1431 (n=30)"
+      ]
+    },
+    {
+      "model": "CPI",
+      "current_weight": 0.9,
+      "suggested_weight": 0.92,
+      "delta": 0.02,
+      "action": "RAISE",
+      "confidence": "MEDIUM",
+      "n": 34,
+      "brier": 0.1759,
+      "reason": [
+        "Good calibration: Brier=0.1759 (n=34)"
       ]
     },
     {
@@ -344,29 +357,8 @@
       "reason": [
         "Need 20 more resolved signals (have 0)"
       ]
-    },
-    {
-      "model": "CPI",
-      "n": 34,
-      "brier": 0.1759,
-      "current_weight": 0.9,
-      "suggested_weight": 0.95,
-      "delta": 0.05,
-      "action": "RAISE",
-      "confidence": "HIGH",
-      "reason": [
-        "Strong performance: Brier=0.1759 (n=34)"
-      ],
-      "auto_apply_eligible": false
     }
   ],
   "any_actionable": true,
-  "auto_apply_ready": false,
-  "last_signal_resolved": {
-    "market": "CPI YoY>3.6% NOV",
-    "model": "CPI",
-    "direction": "NO",
-    "outcome": "WON",
-    "timestamp": "2026-12-10T16:17:22.236719"
-  }
+  "auto_apply_ready": false
 }
