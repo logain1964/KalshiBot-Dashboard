@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T02:02:19.825443",
-  "total_signals": 2305,
+  "generated_at": "2026-12-12T12:02:14.817971",
+  "total_signals": 2306,
   "signals_with_stats": 350,
   "min_resolved_required": 5,
   "signals": {
@@ -41492,6 +41492,24 @@
       "avg_model_pct": 68.0,
       "confidence": "INSUFFICIENT_DATA",
       "last_fired": "2026-12-10",
+      "has_stats": false
+    },
+    "SUN vs NFO -- SUN wins|YES|EPL_GAME": {
+      "market": "SUN vs NFO -- SUN wins",
+      "direction": "YES",
+      "model": "EPL_GAME",
+      "market_type": "EPL_GAME",
+      "fires": 1,
+      "resolved": 0,
+      "wins": 0,
+      "win_rate_pct": null,
+      "avg_brier": null,
+      "beats_random": null,
+      "avg_edge_cents": 9.0,
+      "avg_kalshi_cents": 24.5,
+      "avg_model_pct": 33.5,
+      "confidence": "INSUFFICIENT_DATA",
+      "last_fired": "2026-12-12",
       "has_stats": false
     }
   }
