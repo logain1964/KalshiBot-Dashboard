@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T16:17:12.920087",
-  "total_signals": 2308,
+  "generated_at": "2026-12-13T02:02:22.836250",
+  "total_signals": 2309,
   "signals_with_stats": 350,
   "min_resolved_required": 5,
   "signals": {
@@ -41544,6 +41544,24 @@
       "avg_edge_cents": 8.4,
       "avg_kalshi_cents": 40.5,
       "avg_model_pct": 48.9,
+      "confidence": "INSUFFICIENT_DATA",
+      "last_fired": "2026-12-12",
+      "has_stats": false
+    },
+    "BRE vs NEW -- NEW wins|NO|EPL_GAME": {
+      "market": "BRE vs NEW -- NEW wins",
+      "direction": "NO",
+      "model": "EPL_GAME",
+      "market_type": "EPL_GAME",
+      "fires": 1,
+      "resolved": 0,
+      "wins": 0,
+      "win_rate_pct": null,
+      "avg_brier": null,
+      "beats_random": null,
+      "avg_edge_cents": 8.5,
+      "avg_kalshi_cents": 74.5,
+      "avg_model_pct": 83.0,
       "confidence": "INSUFFICIENT_DATA",
       "last_fired": "2026-12-12",
       "has_stats": false
