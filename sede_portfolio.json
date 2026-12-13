@@ -7,7 +7,7 @@
     "current_bankroll": 1007.47,
     "currency": "USD",
     "status": "paper",
-    "last_updated": "2026-12-13T06:02:25"
+    "last_updated": "2026-12-13T10:17:16"
   },
   "config": {
     "sizing": {
@@ -69,7 +69,7 @@
       "brier_score": null,
       "close_note": null,
       "current_price_cents": 74.5,
-      "last_checked": "2026-12-13 06:02 CT"
+      "last_checked": "2026-12-13 10:17 CT"
     },
     {
       "id": 6,
@@ -94,7 +94,7 @@
       "brier_score": null,
       "close_note": null,
       "current_price_cents": 91.5,
-      "last_checked": "2026-12-13 06:02 CT"
+      "last_checked": "2026-12-13 10:17 CT"
     },
     {
       "id": 7,
@@ -118,8 +118,8 @@
       "pnl_dollars": null,
       "brier_score": null,
       "close_note": null,
-      "current_price_cents": 54.0,
-      "last_checked": "2026-12-13 06:02 CT"
+      "current_price_cents": 57.5,
+      "last_checked": "2026-12-13 10:17 CT"
     },
     {
       "id": 9,
@@ -143,8 +143,8 @@
       "pnl_dollars": null,
       "brier_score": null,
       "close_note": null,
-      "current_price_cents": 68.5,
-      "last_checked": "2026-12-13 06:02 CT"
+      "current_price_cents": 70.0,
+      "last_checked": "2026-12-13 10:17 CT"
     },
     {
       "id": 13,
@@ -169,7 +169,7 @@
       "brier_score": null,
       "close_note": null,
       "current_price_cents": 73.5,
-      "last_checked": "2026-12-13 06:02 CT",
+      "last_checked": "2026-12-13 10:17 CT",
       "_thesis_decay_flagged_at": "2026-12-04 20:02 CT"
     },
     {
@@ -194,8 +194,8 @@
       "pnl_dollars": null,
       "brier_score": null,
       "close_note": null,
-      "current_price_cents": 90.5,
-      "last_checked": "2026-12-13 06:02 CT"
+      "current_price_cents": 89.5,
+      "last_checked": "2026-12-13 10:17 CT"
     }
   ],
   "closed_positions": [
