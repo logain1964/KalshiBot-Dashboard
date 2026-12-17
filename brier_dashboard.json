@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T12:02:48.417226",
-  "total_resolved": 2822,
+  "generated_at": "2026-12-17T16:17:46.171904",
+  "total_resolved": 2826,
   "by_model": {
     "GDP": {
       "n": 16,
@@ -115,18 +115,18 @@
       "event_avg_brier": 0.2065
     },
     "CLAIMS": {
-      "n": 30,
-      "correct": 12,
-      "acc_pct": 40.0,
-      "avg_brier": 0.1431,
-      "avg_logloss": 0.4563,
-      "avg_edge": 14.8,
+      "n": 34,
+      "correct": 13,
+      "acc_pct": 38.2,
+      "avg_brier": 0.1531,
+      "avg_logloss": 0.4772,
+      "avg_edge": 14.1,
       "beats_random": true,
-      "n_events": 7,
-      "correlated_events": 7,
+      "n_events": 8,
+      "correlated_events": 8,
       "gate1_n_ok": false,
-      "event_acc_pct": 40.7,
-      "event_avg_brier": 0.1462
+      "event_acc_pct": 38.8,
+      "event_avg_brier": 0.1564
     }
   },
   "unverified_models": {
@@ -216,17 +216,17 @@
       "rows_clear_15c_real": 1
     },
     "CLAIMS": {
-      "n": 30,
-      "n_events": 7,
-      "win_rate_pct": 40.0,
-      "mid_pnl_cents": 384.5,
-      "real_pnl_cents": 252.0,
-      "fees_cents": 49.0,
-      "event_mean_real_pnl_cents": 36.0,
-      "event_pnl_t_stat": 0.76,
+      "n": 34,
+      "n_events": 8,
+      "win_rate_pct": 38.2,
+      "mid_pnl_cents": 283.0,
+      "real_pnl_cents": 132.0,
+      "fees_cents": 57.0,
+      "event_mean_real_pnl_cents": 16.5,
+      "event_pnl_t_stat": 0.36,
       "events_pnl_positive": 5,
-      "pct_pnl_survives": 65.5,
-      "rows_clear_8c_mid": 22,
+      "pct_pnl_survives": 46.6,
+      "rows_clear_8c_mid": 25,
       "rows_clear_8c_real": 15,
       "rows_clear_15c_mid": 13,
       "rows_clear_15c_real": 9
@@ -241,8 +241,8 @@
     },
     "CLAIMS": {
       "status": "OK",
-      "days_since": 7,
-      "last_resolved": "2026-12-10"
+      "days_since": 0,
+      "last_resolved": "2026-12-17"
     },
     "CPI": {
       "status": "OK",
@@ -326,8 +326,8 @@
     "stale_only": [
       {
         "model": "CLAIMS",
-        "dashboard_n": 30,
-        "scorer_n": 48
+        "dashboard_n": 34,
+        "scorer_n": 52
       }
     ]
   }

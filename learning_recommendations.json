@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:02:48.432567",
+  "generated_at": "2026-12-17T16:17:46.186526",
   "current_threshold": 8,
   "current_weights": {
     "GDP": 0.6,
@@ -27,13 +27,13 @@
       "suggested_threshold": 9,
       "action": "RAISE",
       "confidence": "MEDIUM",
-      "n_above": 172,
-      "n_below": 30,
-      "brier_above": 0.307344,
-      "brier_below": 0.102407,
+      "n_above": 177,
+      "n_below": 34,
+      "brier_above": 0.30721,
+      "brier_below": 0.116181,
       "reason": [
-        "Sub-threshold signals winning: Brier=0.1024 (46.7% acc, n=30)",
-        "Above-threshold signals underperforming: Brier=0.3073 (n=172)"
+        "Sub-threshold signals winning: Brier=0.1162 (47.1% acc, n=34)",
+        "Above-threshold signals underperforming: Brier=0.3072 (n=177)"
       ]
     },
     {
@@ -157,10 +157,10 @@
       "delta": 0.02,
       "action": "RAISE",
       "confidence": "MEDIUM",
-      "n": 30,
-      "brier": 0.1431,
+      "n": 34,
+      "brier": 0.1531,
       "reason": [
-        "Good calibration: Brier=0.1431 (n=30)"
+        "Good calibration: Brier=0.1531 (n=34)"
       ]
     },
     {
