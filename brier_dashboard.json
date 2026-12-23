@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T12:04:37.364376",
-  "total_resolved": 2826,
+  "generated_at": "2026-12-23T16:19:30.172753",
+  "total_resolved": 2830,
   "by_model": {
     "GDP": {
       "n": 16,
@@ -115,18 +115,18 @@
       "event_avg_brier": 0.2065
     },
     "CLAIMS": {
-      "n": 34,
-      "correct": 13,
-      "acc_pct": 38.2,
-      "avg_brier": 0.1531,
-      "avg_logloss": 0.4772,
-      "avg_edge": 14.1,
+      "n": 38,
+      "correct": 14,
+      "acc_pct": 36.8,
+      "avg_brier": 0.1534,
+      "avg_logloss": 0.4787,
+      "avg_edge": 14.0,
       "beats_random": true,
-      "n_events": 8,
-      "correlated_events": 8,
+      "n_events": 9,
+      "correlated_events": 9,
       "gate1_n_ok": false,
-      "event_acc_pct": 38.8,
-      "event_avg_brier": 0.1564
+      "event_acc_pct": 37.2,
+      "event_avg_brier": 0.1563
     }
   },
   "unverified_models": {
@@ -216,18 +216,18 @@
       "rows_clear_15c_real": 1
     },
     "CLAIMS": {
-      "n": 34,
-      "n_events": 8,
-      "win_rate_pct": 38.2,
-      "mid_pnl_cents": 283.0,
-      "real_pnl_cents": 132.0,
-      "fees_cents": 57.0,
-      "event_mean_real_pnl_cents": 16.5,
-      "event_pnl_t_stat": 0.36,
+      "n": 38,
+      "n_events": 9,
+      "win_rate_pct": 36.8,
+      "mid_pnl_cents": 240.5,
+      "real_pnl_cents": 77.0,
+      "fees_cents": 64.0,
+      "event_mean_real_pnl_cents": 8.6,
+      "event_pnl_t_stat": 0.21,
       "events_pnl_positive": 5,
-      "pct_pnl_survives": 46.6,
-      "rows_clear_8c_mid": 25,
-      "rows_clear_8c_real": 15,
+      "pct_pnl_survives": 32.0,
+      "rows_clear_8c_mid": 29,
+      "rows_clear_8c_real": 18,
       "rows_clear_15c_mid": 13,
       "rows_clear_15c_real": 9
     }
@@ -241,8 +241,8 @@
     },
     "CLAIMS": {
       "status": "OK",
-      "days_since": 6,
-      "last_resolved": "2026-12-17"
+      "days_since": 1,
+      "last_resolved": "2026-12-22"
     },
     "CPI": {
       "status": "OK",
@@ -326,8 +326,8 @@
     "stale_only": [
       {
         "model": "CLAIMS",
-        "dashboard_n": 34,
-        "scorer_n": 52
+        "dashboard_n": 38,
+        "scorer_n": 56
       }
     ]
   }
