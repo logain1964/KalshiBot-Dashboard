@@ -4,10 +4,10 @@
     "version": "1.0",
     "description": "SEDE autonomous portfolio -- subscriber-facing track record. SEPARATE from paper_trades.json (Rus validation record). Never write to paper_trades.json from portfolio_manager_sede.py.",
     "starting_bankroll": 1000.0,
-    "current_bankroll": 1007.47,
+    "current_bankroll": 1061.78,
     "currency": "USD",
     "status": "paper",
-    "last_updated": "2026-12-31T20:04:01"
+    "last_updated": "2027-01-01T06:04:09"
   },
   "config": {
     "sizing": {
@@ -31,19 +31,19 @@
     }
   },
   "performance": {
-    "total_trades": 14,
+    "total_trades": 16,
     "open_trades": 6,
-    "closed_trades": 8,
-    "wins": 4,
+    "closed_trades": 10,
+    "wins": 6,
     "losses": 3,
     "early_exits": 1,
-    "win_rate_pct": 50.0,
-    "total_pnl": 7.47,
-    "running_bankroll": 1007.47,
-    "peak_bankroll": 1007.47,
+    "win_rate_pct": 60.0,
+    "total_pnl": 61.78,
+    "running_bankroll": 1061.78,
+    "peak_bankroll": 1061.78,
     "max_drawdown_dollars": 52.02,
     "avg_edge_cents": 20.29534505481626,
-    "avg_brier_score": 0.4093
+    "avg_brier_score": 0.5015
   },
   "open_positions": [
     {
@@ -68,8 +68,8 @@
       "pnl_dollars": null,
       "brier_score": null,
       "close_note": null,
-      "current_price_cents": 39.0,
-      "last_checked": "2026-12-31 20:04 CT"
+      "current_price_cents": 39.5,
+      "last_checked": "2027-01-01 06:04 CT"
     },
     {
       "id": 6,
@@ -93,8 +93,8 @@
       "pnl_dollars": null,
       "brier_score": null,
       "close_note": null,
-      "current_price_cents": 55.0,
-      "last_checked": "2026-12-31 20:04 CT"
+      "current_price_cents": 55.5,
+      "last_checked": "2027-01-01 06:04 CT"
     },
     {
       "id": 7,
@@ -119,7 +119,7 @@
       "brier_score": null,
       "close_note": null,
       "current_price_cents": 57.0,
-      "last_checked": "2026-12-31 20:04 CT"
+      "last_checked": "2027-01-01 06:04 CT"
     },
     {
       "id": 9,
@@ -144,48 +144,22 @@
       "brier_score": null,
       "close_note": null,
       "current_price_cents": 68.5,
-      "last_checked": "2026-12-31 20:04 CT"
+      "last_checked": "2027-01-01 06:04 CT"
     },
     {
-      "id": 13,
-      "entered_at": "2026-12-04 06:02 CT",
-      "market_ticker": "KXBTCMINY-27JAN01-40000.00",
-      "description": "BTC<$40k Dec31",
-      "model": "BTC",
-      "direction": "NO",
-      "entry_price_cents": 72.0,
-      "contracts": 34,
-      "size_dollars": 25.0,
-      "max_loss_dollars": 25.0,
-      "max_profit_dollars": 24.48,
-      "model_probability_pct": 92.13199968789206,
-      "edge_cents": 20.131999687892066,
-      "sede_rating": "HIGH",
-      "status": "OPEN",
-      "result": null,
-      "exit_price_cents": null,
-      "exit_date": null,
-      "pnl_dollars": null,
-      "brier_score": null,
-      "close_note": null,
-      "current_price_cents": 99.5,
-      "last_checked": "2026-12-31 20:04 CT",
-      "_thesis_decay_flagged_at": "2026-12-04 20:02 CT"
-    },
-    {
-      "id": 14,
-      "entered_at": "2026-12-04 20:02 CT",
-      "market_ticker": "KXBTCMINY-27JAN01-35000.00",
-      "description": "BTC<$35k Dec31",
-      "model": "BTC",
-      "direction": "NO",
-      "entry_price_cents": 58.5,
-      "contracts": 51,
+      "id": 15,
+      "entered_at": "2027-01-01 06:04 CT",
+      "market_ticker": "KXRATECUTCOUNT-27DEC31-T0",
+      "description": "Fed cuts 0x 2026",
+      "model": "FED",
+      "direction": "YES",
+      "entry_price_cents": 40.0,
+      "contracts": 75,
       "size_dollars": 30.0,
       "max_loss_dollars": 30.0,
-      "max_profit_dollars": 29.83,
-      "model_probability_pct": 89.42141151728404,
-      "edge_cents": 30.921411517284042,
+      "max_profit_dollars": 45.0,
+      "model_probability_pct": 99.9,
+      "edge_cents": 59.9,
       "sede_rating": "HIGH",
       "status": "OPEN",
       "result": null,
@@ -193,9 +167,30 @@
       "exit_date": null,
       "pnl_dollars": null,
       "brier_score": null,
-      "close_note": null,
-      "current_price_cents": 99.5,
-      "last_checked": "2026-12-31 20:04 CT"
+      "close_note": null
+    },
+    {
+      "id": 16,
+      "entered_at": "2027-01-01 06:04 CT",
+      "market_ticker": "KXRATECUTCOUNT-27DEC31-T1",
+      "description": "Fed cuts 1x 2026",
+      "model": "FED",
+      "direction": "NO",
+      "entry_price_cents": 74.5,
+      "contracts": 40,
+      "size_dollars": 30.0,
+      "max_loss_dollars": 30.0,
+      "max_profit_dollars": 29.8,
+      "model_probability_pct": 99.9,
+      "edge_cents": 25.4,
+      "sede_rating": "HIGH",
+      "status": "OPEN",
+      "result": null,
+      "exit_price_cents": null,
+      "exit_date": null,
+      "pnl_dollars": null,
+      "brier_score": null,
+      "close_note": null
     }
   ],
   "closed_positions": [
@@ -397,6 +392,57 @@
       "close_note": "Market resolved no -- our NO wins",
       "current_price_cents": 75.5,
       "last_checked": "2026-12-10 06:02 CT"
+    },
+    {
+      "id": 13,
+      "entered_at": "2026-12-04 06:02 CT",
+      "market_ticker": "KXBTCMINY-27JAN01-40000.00",
+      "description": "BTC<$40k Dec31",
+      "model": "BTC",
+      "direction": "NO",
+      "entry_price_cents": 72.0,
+      "contracts": 34,
+      "size_dollars": 25.0,
+      "max_loss_dollars": 25.0,
+      "max_profit_dollars": 24.48,
+      "model_probability_pct": 92.13199968789206,
+      "edge_cents": 20.131999687892066,
+      "sede_rating": "HIGH",
+      "status": "CLOSED",
+      "result": "WON",
+      "exit_price_cents": 100.0,
+      "exit_date": "2027-01-01 06:04 CT",
+      "pnl_dollars": 24.48,
+      "brier_score": 0.8488,
+      "close_note": "Market resolved no -- our NO wins",
+      "current_price_cents": 99.5,
+      "last_checked": "2026-12-31 20:04 CT",
+      "_thesis_decay_flagged_at": "2026-12-04 20:02 CT"
+    },
+    {
+      "id": 14,
+      "entered_at": "2026-12-04 20:02 CT",
+      "market_ticker": "KXBTCMINY-27JAN01-35000.00",
+      "description": "BTC<$35k Dec31",
+      "model": "BTC",
+      "direction": "NO",
+      "entry_price_cents": 58.5,
+      "contracts": 51,
+      "size_dollars": 30.0,
+      "max_loss_dollars": 30.0,
+      "max_profit_dollars": 29.83,
+      "model_probability_pct": 89.42141151728404,
+      "edge_cents": 30.921411517284042,
+      "sede_rating": "HIGH",
+      "status": "CLOSED",
+      "result": "WON",
+      "exit_price_cents": 100.0,
+      "exit_date": "2027-01-01 06:04 CT",
+      "pnl_dollars": 29.83,
+      "brier_score": 0.7996,
+      "close_note": "Market resolved no -- our NO wins",
+      "current_price_cents": 99.5,
+      "last_checked": "2026-12-31 20:04 CT"
     }
   ],
   "daily_snapshots": [
